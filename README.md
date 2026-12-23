@@ -5,7 +5,7 @@ I build websites and run AI automation systems for cross-border teams. I also ru
 🌐 **Personal site:** https://alanlau.vercel.app
 🛠 **My work / portfolio:** https://alanlau.vercel.app/work
 ✉️ **Email:** youeshopent@gmail.com
-💬 **WhatsApp:** +60 15-8978 766
+💬 **WhatsApp:** [+60 16-897 8766](https://wa.me/60168978766)
 📍 **Based in:** Tawau, Sabah, Malaysia (GMT+8)
 
 ---
